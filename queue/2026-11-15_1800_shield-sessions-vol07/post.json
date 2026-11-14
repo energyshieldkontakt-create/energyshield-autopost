@@ -1,0 +1,57 @@
+{
+  "publish_at": "2026-11-15T18:00:00+01:00",
+  "erstellt_am": "2026-11-14T18:51:23+01:00",
+  "typ": "karussell",
+  "status": "freigabe",
+  "caption": "Shield Sessions VOL. 07 🛡️\n\nITS NEURO TIME AGAIN BABY - SESSION NUMERO #7 BY JHINX Habt Spaß 💥\n\n@jhinx.dnb mit Neurofunk, 180 BPM.\n\n🔊 Wischen für 3 Hot Cues aus dem Set\n🎧 Voller Mix auf SoundCloud – Link in Bio\n\n#drumandbass #dnb #neurofunk #dnbmix #shieldsessions #energyshield #kirchheimteck #stuttgartdnb",
+  "collaborators": ["jhinx.dnb"],
+  "mix_drive_id": "1NJTcvwN6PUl3J3HWinnX9ahPMLWQKSRA",
+  "slides": [
+    {
+      "vorlage": "cover",
+      "dj": "Jhinx",
+      "vol": 7,
+      "stil": "Neurofunk",
+      "bpm": 180
+    },
+    {
+      "vorlage": "quadrat",
+      "bild": "dj.jpg",
+      "akzent": "neuro",
+      "kicker": "Resident · Vol. 07",
+      "titel": "Jhinx",
+      "fuss": "Shield Sessions · Jeden Sonntag"
+    }
+  ],
+  "hoerproben": [
+    { "im_mix": "7:50", "dauer": 30 },
+    { "im_mix": "19:27", "dauer": 30 },
+    { "im_mix": "20:52", "dauer": 30 }
+  ],
+  "tracklist": [
+    "Punchman – Стужа",
+    "Gexan – Time Tick",
+    "Gydra – Frostbolt",
+    "TNTKLZ – Reckoning (Stonx Remix)",
+    "State of Mind – Doomsday",
+    "Phenikz – Panic Room",
+    "Exult, The Neuroheadz – The Wolf Of Bristol",
+    "Qwake, CPTL PNSHMNT – Bloody",
+    "Richart, Yimura – Muncher",
+    "Black Sun Empire, State Of Mind – On A Mission",
+    "Meph, Gexan – Hope (Karpa Remix)",
+    "Dossa, Locuzzed – Get Nasty (Vandermou Remix)",
+    "HighThere – I.C.E",
+    "Paimon, Place2b – Complete Me",
+    "BMotion – Tekken",
+    "Decrese – You Wanna Dance",
+    "Karpa – Next Level",
+    "Gydra – Zabor",
+    "Myselor – Break",
+    "Disphonia – Can't Hold Back (Gydra Remix)",
+    "RAIDO, Karpa – Kill Loop (A-Cray Remix)",
+    "Place 2B – Badduss",
+    "Asom – Stupid",
+    "Cyn – Darkness Surrounding"
+  ]
+}
