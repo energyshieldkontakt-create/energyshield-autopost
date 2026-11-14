@@ -40,7 +40,7 @@ async def _scan(mix, dauer):
                             "-ac", "1", "-ar", "44100", str(stueck)], check=True)
             try:
                 erkennen = getattr(shazam, "recognize", None) or shazam.recognize_song
-                antwort = await erkennen(str(stueck))
+                antwort = await asyncio.wait_for(erkennen(str(stueck)), 30)  # hängende Anfrage nicht ewig abwarten
             except Exception as e:  # einzelne Aussetzer ignorieren
                 print(f"  Shazam bei {t}s: {e}")
                 antwort = {}
