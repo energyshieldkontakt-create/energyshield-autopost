@@ -1,6 +1,6 @@
 # Vorschau: geplante Posts
 
-Stand: 08.11.2026 11:05. Jeder Post geht frühestens **24 Stunden nach seiner Erstellung** online.
+Stand: 14.11.2026 20:21. Jeder Post geht frühestens **24 Stunden nach seiner Erstellung** online.
 
 Posts werden 4 Tage vor ihrem Termin an Buffer übergeben und verschwinden dann von hier.
 
@@ -204,5 +204,26 @@ Status: **freigabe** · Collab: @stone_d_97
 <img src="queue/2026-11-08_1800_shield-sessions-vol06/media/1.jpg" width="240"> <img src="queue/2026-11-08_1800_shield-sessions-vol06/media/2.jpg" width="240"> <img src="queue/2026-11-08_1800_shield-sessions-vol06/media/soundcloud.jpg" width="240">
 
 [Video-Slide 3 ansehen](queue/2026-11-08_1800_shield-sessions-vol06/media/3.mp4) · [Video-Slide 4 ansehen](queue/2026-11-08_1800_shield-sessions-vol06/media/4.mp4) · [Video-Slide 5 ansehen](queue/2026-11-08_1800_shield-sessions-vol06/media/5.mp4) · [post.json bearbeiten](queue/2026-11-08_1800_shield-sessions-vol06/post.json)
+
+---
+
+## So 15.11. 18:00 · karussell · `2026-11-15_1800_shield-sessions-vol07`
+
+Status: **freigabe** · Collab: @jhinx.dnb
+
+> Shield Sessions VOL. 07 🛡️
+> 
+> ITS NEURO TIME AGAIN BABY - SESSION NUMERO #7 BY JHINX Habt Spaß 💥
+> 
+> @jhinx.dnb mit Neurofunk, 180 BPM.
+> 
+> 🔊 Wischen für 3 Hot Cues aus dem Set
+> 🎧 Voller Mix auf SoundCloud – Link in Bio
+> 
+> #drumandbass #dnb #neurofunk #dnbmix #shieldsessions #energyshield #kirchheimteck #stuttgartdnb
+
+<img src="queue/2026-11-15_1800_shield-sessions-vol07/media/1.jpg" width="240"> <img src="queue/2026-11-15_1800_shield-sessions-vol07/media/2.jpg" width="240"> <img src="queue/2026-11-15_1800_shield-sessions-vol07/media/soundcloud.jpg" width="240">
+
+[Video-Slide 3 ansehen](queue/2026-11-15_1800_shield-sessions-vol07/media/3.mp4) · [Video-Slide 4 ansehen](queue/2026-11-15_1800_shield-sessions-vol07/media/4.mp4) · [Video-Slide 5 ansehen](queue/2026-11-15_1800_shield-sessions-vol07/media/5.mp4) · [post.json bearbeiten](queue/2026-11-15_1800_shield-sessions-vol07/post.json)
 
 ---

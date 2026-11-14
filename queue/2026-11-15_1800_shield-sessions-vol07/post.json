@@ -4,7 +4,9 @@
   "typ": "karussell",
   "status": "freigabe",
   "caption": "Shield Sessions VOL. 07 🛡️\n\nITS NEURO TIME AGAIN BABY - SESSION NUMERO #7 BY JHINX Habt Spaß 💥\n\n@jhinx.dnb mit Neurofunk, 180 BPM.\n\n🔊 Wischen für 3 Hot Cues aus dem Set\n🎧 Voller Mix auf SoundCloud – Link in Bio\n\n#drumandbass #dnb #neurofunk #dnbmix #shieldsessions #energyshield #kirchheimteck #stuttgartdnb",
-  "collaborators": ["jhinx.dnb"],
+  "collaborators": [
+    "jhinx.dnb"
+  ],
   "mix_drive_id": "1NJTcvwN6PUl3J3HWinnX9ahPMLWQKSRA",
   "slides": [
     {
@@ -24,9 +26,18 @@
     }
   ],
   "hoerproben": [
-    { "im_mix": "7:50", "dauer": 30 },
-    { "im_mix": "19:27", "dauer": 30 },
-    { "im_mix": "20:52", "dauer": 30 }
+    {
+      "im_mix": "7:50",
+      "dauer": 30
+    },
+    {
+      "im_mix": "19:27",
+      "dauer": 30
+    },
+    {
+      "im_mix": "20:52",
+      "dauer": 30
+    }
   ],
   "tracklist": [
     "Punchman – Стужа",
@@ -53,5 +64,119 @@
     "Place 2B – Badduss",
     "Asom – Stupid",
     "Cyn – Darkness Surrounding"
+  ],
+  "trackid": [
+    [
+      0,
+      "Punchman – Стужа"
+    ],
+    [
+      132,
+      "Gexan – Time Tick"
+    ],
+    [
+      160,
+      "Gydra – Frostbolt"
+    ],
+    [
+      240,
+      "TNTKLZ – Reckoning (Stonx Remix)"
+    ],
+    [
+      320,
+      "State of Mind – Doomsday"
+    ],
+    [
+      412,
+      "Phenikz – Panic Room"
+    ],
+    [
+      420,
+      "Exult, The Neuroheadz – The Wolf Of Bristol"
+    ],
+    [
+      452,
+      "Qwake, CPTL PNSHMNT – Bloody"
+    ],
+    [
+      530,
+      "Richart, Yimura – Muncher"
+    ],
+    [
+      607,
+      "Black Sun Empire, State Of Mind – On A Mission"
+    ],
+    [
+      685,
+      "Meph, Gexan – Hope (Karpa Remix)"
+    ],
+    [
+      762,
+      "Dossa, Locuzzed – Get Nasty (Vandermou Remix)"
+    ],
+    [
+      840,
+      "HighThere – I.C.E"
+    ],
+    [
+      900,
+      "lil seco – U DON'T KNOW ME"
+    ],
+    [
+      920,
+      "Paimon, Place2b – Complete Me"
+    ],
+    [
+      1012,
+      "BMotion – Tekken"
+    ],
+    [
+      1020,
+      "Decrese – You Wanna Dance"
+    ],
+    [
+      1060,
+      "Gydra – Frostbolt"
+    ],
+    [
+      1152,
+      "Karpa – Next Level"
+    ],
+    [
+      1156,
+      "Gydra – Zabor"
+    ],
+    [
+      1160,
+      "Myselor – Break"
+    ],
+    [
+      1240,
+      "MUROinc – Oncast 001"
+    ],
+    [
+      1320,
+      "Myselor – Break"
+    ],
+    [
+      1332,
+      "Disphonia – Can't Hold Back (Gydra Remix)"
+    ],
+    [
+      1340,
+      "RAIDO, Karpa – Kill Loop (A-Cray Remix)"
+    ],
+    [
+      1400,
+      "Place 2B – Badduss"
+    ],
+    [
+      1460,
+      "Asom – Stupid"
+    ],
+    [
+      1480,
+      "Cyn – Darkness Surrounding"
+    ]
   ]
 }
