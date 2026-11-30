@@ -1,6 +1,6 @@
 # Vorschau: geplante Posts
 
-Stand: 14.11.2026 20:21. Jeder Post geht frühestens **24 Stunden nach seiner Erstellung** online.
+Stand: 30.11.2026 16:52. Jeder Post geht frühestens **24 Stunden nach seiner Erstellung** online.
 
 Posts werden 4 Tage vor ihrem Termin an Buffer übergeben und verschwinden dann von hier.
 
