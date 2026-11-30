@@ -404,7 +404,6 @@
     if (S.an_neue) mitte.appendChild(balken(event ? 'An alle, die zum ersten Mal kommen' : 'An alle, die neu dabei sind', S.an_neue));
     inhalt.appendChild(mitte);
     if (!event) return null;
-    inhalt.appendChild(el('span', 'tag voll orb plaetze', 'Nur 120 Plätze'));
     const g = el('div', 'infos');
     for (const [label, wert, zahl] of [['Samstag', '30.01.', true], ['Wo', 'Club Bastion\nKirchheim'], ['Eintritt', 'Abendkasse\nab 18 Jahren']]) {
       const c = el('div', 'zelle');

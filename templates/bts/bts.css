@@ -179,10 +179,9 @@ body { position: relative; background: var(--nacht); color: var(--weiss); font-f
 /* ---------- 7 Am 30.1. in der Bastion ---------- */
 .bastion { --gx: 50%; --gy: 30%; }
 .bastion .titel { margin-top: 26px; }
-/* Antworten mittig zwischen Titel und „Nur 120 Plätze“; bei vollen Slides bleibt der Mindestabstand */
+/* Antworten mittig zwischen Titel und Event-Raster (ohne Platzzahl, Oliver 30.11.); bei vollen Slides bleibt der Mindestabstand */
 .mitte { flex: 1 0 auto !important; display: flex; flex-direction: column; justify-content: center; padding: 44px 0 34px; }
 .bastion .balken + .balken { margin-top: 34px; }
-.plaetze { align-self: center !important; }
 .infos { margin-top: 34px; display: grid; grid-template-columns: 1fr 1.25fr 1fr; border-top: 1px solid var(--linie); }
 .zelle { display: flex; flex-direction: column; align-items: center; gap: 10px; padding-top: 28px; text-align: center; }
 .zelle + .zelle { border-left: 1px solid var(--linie); }

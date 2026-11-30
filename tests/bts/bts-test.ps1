@@ -79,6 +79,7 @@ foreach ($datei in $faelle) {
     if ($ohneDaten -match '[!?…]\.<') { $grund += "Satzzeichen doppelt (z. B. !.)" }
     $ankuendigung = @($fallDaten.slides)[$i - 1].ankuendigung -eq $true
     if ($vorl -eq 'bts-bastion' -and $ankuendigung -and $ohneDaten -notmatch 'ab 18 Jahren') { $grund += "Altersangabe nicht eindeutig (ab 18 Jahren)" }
+    if ($vorl -eq 'bts-bastion' -and $ankuendigung -and $ohneDaten -cmatch '120 Pl') { $grund += "Platzzahl auf der Event-Slide (seit 30.11. ohne)" }
     # Ohne Ankündigung kein Termin, Ort oder Einlass (30.1. ist bis zum Save the Date geheim)
     if ($vorl -eq 'bts-bastion' -and -not $ankuendigung -and $ohneDaten -cmatch '30\.0?1\.|Abendkasse|Club Bastion|120 Pl') { $grund += "Termin oder Ort ohne Ankuendigung" }
     $geprueft++
