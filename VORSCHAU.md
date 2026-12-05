@@ -1,6 +1,6 @@
 # Vorschau: geplante Posts
 
-Stand: 30.11.2026 16:52. Jeder Post geht frühestens **24 Stunden nach seiner Erstellung** online.
+Stand: 05.12.2026 11:09. Jeder Post geht frühestens **24 Stunden nach seiner Erstellung** online.
 
 Posts werden 4 Tage vor ihrem Termin an Buffer übergeben und verschwinden dann von hier.
 
@@ -225,5 +225,26 @@ Status: **freigabe** · Collab: @jhinx.dnb
 <img src="queue/2026-11-15_1800_shield-sessions-vol07/media/1.jpg" width="240"> <img src="queue/2026-11-15_1800_shield-sessions-vol07/media/2.jpg" width="240"> <img src="queue/2026-11-15_1800_shield-sessions-vol07/media/soundcloud.jpg" width="240">
 
 [Video-Slide 3 ansehen](queue/2026-11-15_1800_shield-sessions-vol07/media/3.mp4) · [Video-Slide 4 ansehen](queue/2026-11-15_1800_shield-sessions-vol07/media/4.mp4) · [Video-Slide 5 ansehen](queue/2026-11-15_1800_shield-sessions-vol07/media/5.mp4) · [post.json bearbeiten](queue/2026-11-15_1800_shield-sessions-vol07/post.json)
+
+---
+
+## So 06.12. 18:00 · karussell · `2026-12-06_1800_shield-sessions-vol10`
+
+Status: **freigabe** · Collab: @stone_d_97
+
+> Shield Sessions VOL. 10 🛡️
+> 
+> Tief, langsam, schwer: Runde zehn gehört Stone D.
+> 
+> @stone_d_97 mit Halftime und Deep, 87/174 BPM.
+> 
+> 🔊 Wischen für 3 Hot Cues aus dem Set
+> 🎧 Voller Mix auf SoundCloud – Link in Bio
+> 
+> #drumandbass #dnb #halftime #deepdnb #dnbmix #shieldsessions #energyshield #kirchheimteck
+
+<img src="queue/2026-12-06_1800_shield-sessions-vol10/media/1.jpg" width="240"> <img src="queue/2026-12-06_1800_shield-sessions-vol10/media/2.jpg" width="240"> <img src="queue/2026-12-06_1800_shield-sessions-vol10/media/soundcloud.jpg" width="240">
+
+[Video-Slide 3 ansehen](queue/2026-12-06_1800_shield-sessions-vol10/media/3.mp4) · [Video-Slide 4 ansehen](queue/2026-12-06_1800_shield-sessions-vol10/media/4.mp4) · [Video-Slide 5 ansehen](queue/2026-12-06_1800_shield-sessions-vol10/media/5.mp4) · [post.json bearbeiten](queue/2026-12-06_1800_shield-sessions-vol10/post.json)
 
 ---
