@@ -1,0 +1,60 @@
+{
+  "publish_at": "2026-12-06T18:00:00+01:00",
+  "erstellt_am": "2026-12-05T11:06:36+01:00",
+  "typ": "karussell",
+  "status": "freigabe",
+  "caption": "Shield Sessions VOL. 10 🛡️\n\nTief, langsam, schwer: Runde zehn gehört Stone D.\n\n@stone_d_97 mit Halftime und Deep, 87/174 BPM.\n\n🔊 Wischen für 3 Hot Cues aus dem Set\n🎧 Voller Mix auf SoundCloud – Link in Bio\n\n#drumandbass #dnb #halftime #deepdnb #dnbmix #shieldsessions #energyshield #kirchheimteck",
+  "collaborators": [
+    "stone_d_97"
+  ],
+  "mix_drive_id": "15eNKEJqHFdz08IsvZ_yklj6McjtE8ouC",
+  "slides": [
+    {
+      "vorlage": "cover",
+      "dj": "Stone D",
+      "vol": 10,
+      "stil": "Halftime, Deep",
+      "bpm": "87/174"
+    },
+    {
+      "vorlage": "quadrat",
+      "bild": "dj.jpg",
+      "akzent": "halftime",
+      "kicker": "Resident · Vol. 10",
+      "titel": "Stone D",
+      "fuss": "Shield Sessions · Jeden Sonntag"
+    }
+  ],
+  "hoerproben": [
+    {
+      "im_mix": "3:18",
+      "dauer": 30,
+      "tracks": ["Cosmic Touch – Hypnagogics", "Spades, Kromuh – Roots"]
+    },
+    {
+      "im_mix": "10:09",
+      "dauer": 30,
+      "tracks": ["Corrupted – Slack", "Ivy Lab – Thirsty"]
+    },
+    {
+      "im_mix": "20:00",
+      "dauer": 30,
+      "tracks": ["Swami – Ching feat. SPEE (Shiva Soundsystem's Mo-Flo Remix)", "QZB – Juniper"]
+    }
+  ],
+  "tracklist": [
+    "Eclipsik – Highest Bid",
+    "Cosmic Touch – Hypnagogics",
+    "Spades, Kromuh – Roots",
+    "Driftwood, Enzyme – Neuroplasticity",
+    "BURNINGBUSH, K MULLY – ECEG",
+    "Corrupted – Slack",
+    "Ivy Lab – Thirsty",
+    "Sinister Souls, RVOLT – Toshinden",
+    "Riko Dan, K Motionz, ArrDee – Heavyweight",
+    "QZB – Polymer",
+    "Swami – Ching feat. SPEE (Shiva Soundsystem's Mo-Flo Remix)",
+    "QZB – Juniper",
+    "Black Barrel – System Off"
+  ]
+}
